@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Snake Arena</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ===== MAIN MENU ===== -->
+
+<div id="mainMenu">
+
+<h1>SNAKE ARENA</h1>
+
+<button onclick="openModeMenu()">PLAY NOW</button>
+
+</div>
+
+
+<!-- ===== MODE MENU ===== -->
+
+<div id="modeMenu">
+
+<h2>Select Mode</h2>
+
+<div class="modeButtons">
+<button onclick="startSingle()">Single Player</button>
+<button onclick="startMulti()">Multiplayer (2-4)</button>
+</div>
+
+<div class="backButton">
+<button onclick="backToMenu()">Back</button>
+</div>
+
+</div>
+
+
+<!-- ===== GAME UI ===== -->
+
+<div id="gameUI">
+
+<div class="hud">
+
+<div class="title">SNAKE ARENA</div>
+
+<div class="stats">
+<span>Score: <b id="score">0</b></span>
+<span>High Score: <b id="highScore">0</b></span>
+</div>
+
+</div>
+
+<canvas id="game" width="500" height="500"></canvas>
+
+</div>
+
+<script src="script.js"></script>
+
+<div class="credit">
+© 2026 Vansh Satija  
+All Rights Reserved
+</div>
+
+</body>
+</html>
